@@ -1,0 +1,54 @@
+name: clock_app
+description: Premium clock app with analog and digital display
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  color_dark: "#121212"
+
+  image: assets/icon/splash.png
+  image_dark: assets/icon/splash.png
+
+  android_12:
+    image: assets/icon/splash.png
+    color: "#FFFFFF"
+    color_dark: "#121212"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_native_splash: ^2.4.6
+  flutter_launcher_icons: ^0.14.4
+  shared_preferences: ^2.5.3
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5
+  intl: ^0.20.2
+  google_fonts: ^6.3.1
+  flutter_animate: ^4.5.2
+  animations: ^2.0.11
+  flex_color_scheme: ^8.3.0
+  icons_plus: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+
+  image_path: assets/icon/icon.png
+
+  adaptive_icon_background: "#FFFFFF"
+
+  adaptive_icon_foreground: assets/icon/icon.png
